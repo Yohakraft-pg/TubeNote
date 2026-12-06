@@ -2,32 +2,41 @@
 
 [日本語](./README.md) | **English**
 
-**“Which episode did they talk about that in?”**
+**“Which video was it where my favorite creator talked about that?”**
 
-TubeNote is a free Windows app for finding moments you remember from YouTube videos. Save existing captions on your PC, search across episodes, and jump back to the exact moment on YouTube.
+TubeNote is a Windows app that saves YouTube captions on your PC so you can find a scene from just a few words you remember.
 
-**[Download TubeNote 1.0.0 for Windows (ZIP)](https://github.com/Yohakraft-pg/TubeNote/releases/download/1.0.0/TubeNote-1.0.0-Windows.zip)**
+**[Download for Windows (ZIP)](https://github.com/Yohakraft-pg/TubeNote/releases/latest/download/TubeNote-1.0.0-Windows.zip)**
 
-## Find a conversation you remember
+## When to use TubeNote
 
-Suppose the host of your favorite radio show once mentioned a café. All you remember is the phrase “cream soda.” Add a few captioned episodes to TubeNote and register that phrase as a keyword. Your keyword bookmarks show which episodes mention it and when. Select a match to read the surrounding conversation, open the video at that timestamp, or copy a link to send to a friend.
+- **Find something your favorite creator said.** Add a song title or a person’s name as a keyword. Keyword bookmarks list the moments when it comes up across your saved videos.
+- **Keep a favorite moment.** Bookmark a line in the captions and add a note. Later, you can reopen the original video at that timestamp.
+- **Review a lesson or an explainer.** Search for a term you heard and read the lines around it to revisit the explanation in context.
 
-Add a personal bookmark if you want to keep the moment, and leave yourself a note. Bookmarks and notes can be exported as CSV or Markdown.
+<img width="1918" height="1028" alt="TubeNote Library showing the video list, captions, and keyword bookmarks" src="https://github.com/user-attachments/assets/798aa881-c27c-4802-a4d7-dce51f6006db" />
 
-## Get started
+## Getting started
 
-1. Download the ZIP above. In Windows, right-click it and choose **Extract All**.
-2. Open the extracted folder and run **TubeNote.exe**.
-3. If the interface opens in Japanese, choose **設定 (Settings)**, set the display language to **English**, save, and restart TubeNote.
-4. In **Single video**, paste a YouTube URL and click **Get captions**. Open **Library** to read and search the transcript.
-5. For several episodes, use **Batch download**. Paste video URLs or get a channel’s video list, then select the episodes you want.
+1. Click **Download for Windows (ZIP)** above.
+2. Right-click the downloaded ZIP file and choose **Extract All**.
+3. Open the extracted folder and run `TubeNote.exe`.
+4. In **Single video**, paste a YouTube video URL and click **Get captions**.
+5. Open **Library** to read the captions and bookmark passages.
 
-You can export captions to a text file per video or combine several transcripts in one file.
+To add several videos at once, open **Batch download**. Paste a list of video URLs, or enter a channel URL and select videos from the list.
 
-## Requirements and caption availability
+You can export captions as plain text and your personal bookmarks and notes as CSV or Markdown.
 
-Tested on Windows 11 with .NET Framework 4.8. TubeNote saves captions already available on YouTube, including automatic captions when available. It does not transcribe audio or automatically translate captions. Availability varies by video. The optional browser integration is experimental. TubeNote is independent of YouTube.
+## System requirements
 
-**Author:** Yohakraft  
-**Contact:** yohakraft.info@gmail.com
+TubeNote has been tested on Windows 11 and uses Microsoft .NET Framework 4.8.
 
+You can fetch captions directly in the app. Browser integration is an optional, experimental feature.
+
+TubeNote retrieves existing captions provided by YouTube. Whether it can fetch them depends on caption availability, the video’s access settings, and how YouTube currently provides captions.
+
+## Author and contact
+
+Author: Yohakraft  
+Email: yohakraft.info@gmail.com
