@@ -1,5 +1,7 @@
 # TubeNote
 
+**日本語** | [English](./README.en.md)
+
 **「推しがあの話をしていたの、どの動画だっけ？」**
 
 TubeNoteは、YouTubeの字幕をパソコンに保存し、覚えている一言から気になる場面を探せるWindowsアプリです。
