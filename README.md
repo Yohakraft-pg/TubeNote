@@ -4,7 +4,7 @@
 
 TubeNoteは、YouTubeの字幕をパソコンに保存し、覚えている一言から気になる場面を探せるWindowsアプリです。
 
-**[Windows版をダウンロード（ZIP）](https://github.com/YOUR-USERNAME/TubeNote/releases/latest/download/TubeNote-1.0.0-Windows.zip)**
+**[Windows版をダウンロード（ZIP）](https://github.com/Yohakraft-pg/TubeNote/releases/latest/download/TubeNote-1.0.0-Windows.zip)**
 
 ## こんなときに
 - **好きな配信者の発言を探したい。** 曲名や人名を登録すると、その言葉が出てきた場面が、保存した動画をまたいで「キーワードしおり」に並びます。
